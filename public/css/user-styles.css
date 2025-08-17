@@ -1,0 +1,233 @@
+/* Reset dan Variabel Global */
+:root {
+    --primary-color: #3498db;
+    --secondary-color: #2ecc71;
+    --danger-color: #e74c3c;
+    --text-color: #333;
+    --background-color: #f4f4f4;
+    --card-background: #ffffff;
+    --border-radius: 8px;
+    --box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    --transition: all 0.3s ease;
+  }
+  
+  * {
+    margin: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: var(--background-color);
+  }
+  
+  /* Layout Kontainer */
+  .container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px;
+  }
+  
+  /* Kartu dan Tabel Styles */
+  .table-card,
+  .backgroundsearch-card {
+    background-color: var(--card-background);
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
+    margin-top: 30px;
+    overflow: hidden;
+    transition: var(--transition);
+  }
+
+  .shadowedwhite-card {
+    background-color: #ffffff;
+    border-radius: var(--border-radius);
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 25px;
+  }
+  
+  .table-card:hover,
+  .shadowedwhite-card:hover,
+  .backgroundsearch-card:hover {
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+  }
+  
+  .shadowedwhite-card,
+  .backgroundsearch-card {
+    padding: 30px;
+  }
+  
+  /* Tabel Styles */
+  .table-card table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+  }
+  
+  .table-card th,
+  .table-card td {
+    padding: 15px;
+    text-align: left;
+  }
+  
+  .table-card th {
+    background-color: #f8f9fa;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.9em;
+    color: #2c3e50;
+  }
+  
+  .table-card tr:nth-child(even) {
+    background-color: #f9f9f9;
+  }
+  
+  .table-card tr:hover {
+    background-color: #e9ecef;
+  }
+  
+/* Button Styles */
+.btn {
+    display: inline-block;
+    padding: 8px 16px;
+    font-size: 0.8em;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    text-align: center;
+    font-weight: 400;
+  }
+  
+  .btn-create-user {
+    background-color: #3498db;
+    border-color: #3498db;
+    margin-top: 10px
+  }
+  
+  .btn-update {
+    background-color: #2ecc71;
+    border-color: #2ecc71;
+  }
+  
+  .btn-delete {
+    background-color: #e74c3c;
+    border-color: #e74c3c;
+    font-size: 16px;
+  }
+  
+  .btn-back {
+    background-color: #95a5a6;
+    border-color: #95a5a6;
+    margin-bottom: 20px;
+  }
+
+  .btn-submit {
+    background-color: #24a0ed;
+    border-color: #24a0ed;
+  }
+  
+  .btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .btn-create-user:hover {
+    background-color: #2980b9;
+    border-color: #2980b9;
+  }
+  
+  .btn-update:hover {
+    background-color: #27ae60;
+    border-color: #27ae60;
+  }
+  
+  .btn-delete:hover {
+    background-color: #c0392b;
+    border-color: #c0392b;
+  }
+  
+  .btn-back:hover {
+    background-color: #7f8c8d;
+    border-color: #7f8c8d;
+  }
+  
+  /* Form Styles */
+  .form-group,
+  .role-formgroup {
+    margin-bottom: 20px;
+  }
+  
+  .form-group label,
+  .role-formgroup label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+  }
+  
+  .form-group input,
+  .form-group select,
+  .role-formgroup input,
+  .role-formgroup select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: var(--border-radius);
+    font-size: 0.9em;
+    transition: var(--transition);
+  }
+  
+  .form-group input:focus,
+  .form-group select:focus,
+  .role-formgroup input:focus,
+  .role-formgroup select:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 2px rgba(52, 152, 219, 0.2);
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .table-card {
+      overflow-x: auto;
+    }
+    
+    .shadowedwhite-card {
+        padding: 20px;
+    }
+      
+    .btn {
+        padding: 8px 12px;
+        font-size: 0.85em;
+    }
+    
+    .form-group input,
+    .form-group select,
+    .role-formgroup input,
+    .role-formgroup select {
+      padding: 10px;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .shadowedwhite-card {
+      padding: 15px;
+    }
+    
+    .btn {
+      display: block;
+      width: 100%;
+      margin-bottom: 10px;
+    }
+    
+    .table-card th,
+    .table-card td {
+      padding: 10px;
+    }
+  }
